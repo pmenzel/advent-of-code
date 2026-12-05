@@ -71,3 +71,7 @@ You still need to find the shortest sequence of instructions which causes the pr
 
 What is the fewest number of instructions required to reprint the single giant barcode?
 
+Your puzzle answer was 1655.
+
+Both parts of this puzzle are complete! They provide two gold stars: **
+
