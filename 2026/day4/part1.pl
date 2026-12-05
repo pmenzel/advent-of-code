@@ -26,7 +26,7 @@ while(<>) {
 				$p = qr/$c2/;
 				print "Testing $c2 = $p\n";
 				# test if $p matches across the entire $_
-				if($_ =~ m/$p++/) {
+				if($_ =~ m/$p+/) {
 					$remainder = $';
 					print "$c matched, remainder=$remainder\n";
 					#replace ? in remainder by . and see if it matches the prefix of the pattern
